@@ -1,0 +1,7 @@
+supplier_id,supplier_name,on_time_delivery_rate,order_accuracy_rate,total_orders
+1,Alpha Logistics,95,98,150
+2,Beta Transport,88,85,200
+3,Gamma Freight,92,95,180
+4,Delta Cargo,85,87,160
+5,Epsilon Movers,90,92,170
+6,Zeta Express,80,83,190
